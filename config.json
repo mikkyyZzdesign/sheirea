@@ -1,0 +1,6 @@
+{
+  "baseUrl": "http://panel.kaira.my.id:26491",
+  "ratBaseUrl": "http://panel.kaira.my.id:26491",
+  "ratSocketUrl": "http://panel.kaira.my.id:26491",
+  "wsRawUrl": "ws://panel.kaira.my.id:26491/ws-raw"
+}
