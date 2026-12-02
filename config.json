@@ -1,6 +1,3 @@
 {
   "baseUrl": "http://public.jhonaleystore.id:2028",
-  "ratBaseUrl": "http://public.jhonaleystore.id:2028",
-  "ratSocketUrl": "http://public.jhonaleystore.id:2028",
-  "wsRawUrl": "ws://public.jhonaleystore.id:2028"
 }
