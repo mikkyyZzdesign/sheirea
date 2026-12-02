@@ -1,6 +1,6 @@
 {
-  "baseUrl": "http://panel.kaira.my.id:26491",
-  "ratBaseUrl": "http://panel.kaira.my.id:26491",
-  "ratSocketUrl": "http://panel.kaira.my.id:26491",
-  "wsRawUrl": "ws://panel.kaira.my.id:26491/ws-raw"
+  "baseUrl": "http://public.jhonaleystore.id:2028",
+  "ratBaseUrl": "http://public.jhonaleystore.id:2028",
+  "ratSocketUrl": "http://public.jhonaleystore.id:2028",
+  "wsRawUrl": "ws://public.jhonaleystore.id:2028"
 }
